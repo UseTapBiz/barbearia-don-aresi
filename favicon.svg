@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Círculo externo - dourado -->
+  <circle cx="60" cy="60" r="56" stroke="#c9a84c" stroke-width="3"/>
+  <!-- Círculo interno - dourado mais fino -->
+  <circle cx="60" cy="60" r="48" stroke="#c9a84c" stroke-width="1.5"/>
+  <!-- Cruz central - tesoura/navalha estilizada -->
+  <path d="M60 20 L60 100" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M20 60 L100 60" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+  <!-- Elipse central - formato de navalha -->
+  <ellipse cx="60" cy="60" rx="18" ry="24" fill="none" stroke="#c9a84c" stroke-width="2.5"/>
+  <!-- Lâmina da navalha - preenchida em dourado -->
+  <path d="M42 60 Q60 42 78 60 Q60 78 42 60" fill="#c9a84c"/>
+</svg>
